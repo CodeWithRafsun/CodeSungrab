@@ -1,104 +1,108 @@
-
-```markdown
-# ☀️ CodeSungrab v3.0.0
-
-**A modern command-line media downloader with authentication system**
-Built for Termux, Linux, Windows & Mac
-
-![Python](https://img.shields.io/badge/Python-3.7+-3776AB?style=flat&logo=python&logoColor=white)
-![Termux](https://img.shields.io/badge/Termux-Compatible-000000?style=flat&logo=termux&logoColor=white)
-![PyPI](https://img.shields.io/badge/PyPI-codesungrab-3776AB?style=flat&logo=pypi&logoColor=white)
-![License](https://img.shields.io/badge/License-MIT-yellow.svg)
-![Version](https://img.shields.io/badge/Version-3.0.0-blue.svg)
-![GitHub stars](https://img.shields.io/github/stars/CodeWithRafsun/CodeSungrab?style=social)
-
-![CodeSungrab Banner](public/codesun.png)
+ওহ ঠিক, একদম বাইরে দিচ্ছি - শুধু কপি করে পেস্ট করবে:
 
 ---
 
-## 📌 About
+☀️ CodeSungrab v3.0.0
+
+A modern command-line media downloader with authentication system
+Built for Termux, Linux, Windows & Mac
+
+https://img.shields.io/badge/Python-3.7+-3776AB?style=flat&logo=python&logoColor=white
+https://img.shields.io/badge/Termux-Compatible-000000?style=flat&logo=termux&logoColor=white
+https://img.shields.io/badge/PyPI-codesungrab-3776AB?style=flat&logo=pypi&logoColor=white
+https://img.shields.io/badge/License-MIT-yellow.svg
+https://img.shields.io/badge/Version-3.0.0-blue.svg
+https://img.shields.io/github/stars/CodeWithRafsun/CodeSungrab?style=social
+
+public/codesun.png
+
+---
+
+📌 About
 
 CodeSungrab is a powerful, Python-based command-line media downloader that supports over 11 platforms. Now with a complete authentication system using Appwrite backend, email verification, and user session management. Developed under the CodeSun brand by Mahedi Hasan Rafsun.
 
-### Why CodeSungrab?
+Why CodeSungrab?
 
-- **Simple** - User-friendly interface with clear menus
-- **Fast** - Parallel downloads with multi-threading
-- **Smart** - Auto-detects platforms and content types
-- **Secure** - Email-based authentication with OTP verification
-- **Beautiful** - Clean terminal UI with banner animations
-- **Powerful** - Supports 11+ platforms with advanced features
-- **Free** - Open-source under MIT License
-
----
-
-## ✨ Features
-
-### Core Features
-- ✓ Multi-Platform Download (11+ platforms)
-- ✓ User Authentication System (Signup/Login/OTP)
-- ✓ Email Verification via SMTP
-- ✓ Video & Audio (Best quality / MP3)
-- ✓ Playlist Download (YouTube with range selection)
-- ✓ Batch Download (Sequential & Parallel)
-- ✓ Parallel Downloads (Up to 10 simultaneous)
-- ✓ Subtitles Support (Embedded captions)
-- ✓ Download Resume (Auto-resume interrupted)
-- ✓ Custom Path (Choose download location)
-- ✓ URL Validation (Smart verification)
-- ✓ Rich Dashboard (Beautiful terminal UI)
-
-### Advanced Features
-- ✓ Proxy Support (HTTP/SOCKS5)
-- ✓ Speed Limit (KB/s or MB/s)
-- ✓ Cookie Support (Authenticated content)
-- ✓ Download History (Track all downloads)
-- ✓ Custom Filename (Configurable templates)
-- ✓ Auto-Retry (Automatic on failure)
-- ✓ Session Management (Persistent login)
-- ✓ Typing Animation (Smooth terminal effects)
-- ✓ Error Handling (Comprehensive management)
-- ✓ Logging (File-based debugging)
+· Simple - User-friendly interface with clear menus
+· Fast - Parallel downloads with multi-threading
+· Smart - Auto-detects platforms and content types
+· Secure - Email-based authentication with OTP verification
+· Beautiful - Clean terminal UI with banner animations
+· Powerful - Supports 11+ platforms with advanced features
+· Free - Open-source under MIT License
 
 ---
 
-## 📱 Supported Platforms
+✨ Features
 
-| Platform | Support | Platform | Support |
-|----------|---------|----------|---------|
-| YouTube | ✅ Full | Facebook | ✅ Full |
-| Instagram | ✅ Full | Twitter / X | ✅ Full |
-| TikTok | ✅ Full | SoundCloud | ✅ Full |
-| Twitch | ✅ Full | Vimeo | ✅ Full |
-| Dailymotion | ✅ Full | Reddit | ✅ Full |
-| Others | ✅ Auto | | |
+Core Features
 
-> **Note:** Any platform supported by yt-dlp is automatically supported!
+· ✓ Multi-Platform Download (11+ platforms)
+· ✓ User Authentication System (Signup/Login/OTP)
+· ✓ Email Verification via SMTP
+· ✓ Video & Audio (Best quality / MP3)
+· ✓ Playlist Download (YouTube with range selection)
+· ✓ Batch Download (Sequential & Parallel)
+· ✓ Parallel Downloads (Up to 10 simultaneous)
+· ✓ Subtitles Support (Embedded captions)
+· ✓ Download Resume (Auto-resume interrupted)
+· ✓ Custom Path (Choose download location)
+· ✓ URL Validation (Smart verification)
+· ✓ Rich Dashboard (Beautiful terminal UI)
+
+Advanced Features
+
+· ✓ Proxy Support (HTTP/SOCKS5)
+· ✓ Speed Limit (KB/s or MB/s)
+· ✓ Cookie Support (Authenticated content)
+· ✓ Download History (Track all downloads)
+· ✓ Custom Filename (Configurable templates)
+· ✓ Auto-Retry (Automatic on failure)
+· ✓ Session Management (Persistent login)
+· ✓ Typing Animation (Smooth terminal effects)
+· ✓ Error Handling (Comprehensive management)
+· ✓ Logging (File-based debugging)
 
 ---
 
-## 🔐 Authentication System (New in v3.0.0)
+📱 Supported Platforms
 
-### Features
-- Email-based signup and login
-- OTP verification for account security
-- Session persistence (3-day timeout)
-- Secure password handling
-- Profile dashboard with download stats
+Platform Support Platform Support
+YouTube ✅ Full Facebook ✅ Full
+Instagram ✅ Full Twitter / X ✅ Full
+TikTok ✅ Full SoundCloud ✅ Full
+Twitch ✅ Full Vimeo ✅ Full
+Dailymotion ✅ Full Reddit ✅ Full
+Others ✅ Auto  
 
-### User Flow
-1. Launch `sungrab` → Auth Screen appears
-2. Choose **Login** or **Signup**
+Note: Any platform supported by yt-dlp is automatically supported!
+
+---
+
+🔐 Authentication System (New in v3.0.0)
+
+Features
+
+· Email-based signup and login
+· OTP verification for account security
+· Session persistence (3-day timeout)
+· Secure password handling
+· Profile dashboard with download stats
+
+User Flow
+
+1. Launch sungrab → Auth Screen appears
+2. Choose Login or Signup
 3. Enter email → Receive OTP
 4. Verify OTP → Access granted
 5. Session saved for 3 days
 
 ---
 
-## 📁 Project Structure
+📁 Project Structure
 
 ```
-
 CodeSungrab/
 ├── main.py              # Entry point
 ├── auth.py              # Authentication logic
@@ -127,23 +131,23 @@ CodeSungrab/
 ├── CHANGELOG.md         # Version history
 ├── LICENSE              # MIT License
 └── README.md            # This file
-
 ```
 
 ---
 
-## 🚀 Installation
+🚀 Installation
 
-### Prerequisites
-- Python 3.7 or higher
-- FFmpeg (for audio/video processing)
-- Git (optional, for source installation)
+Prerequisites
 
-### Option 1: PyPI (Recommended)
+· Python 3.7 or higher
+· FFmpeg (for audio/video processing)
+· Git (optional, for source installation)
+
+Option 1: PyPI (Recommended)
 
 ```bash
 # Install
-pip install codesungrab ( Previous version available. )
+pip install codesungrab
 
 # Run
 sungrab
@@ -228,7 +232,7 @@ Termux (Android)
 ```bash
 pkg update && pkg upgrade -y
 pkg install git python ffmpeg -y
-pip install codesungrab ( Previous version available. )
+pip install codesungrab
 sungrab
 ```
 
@@ -237,7 +241,7 @@ Linux (Ubuntu/Debian)
 ```bash
 sudo apt-get update
 sudo apt-get install python3 python3-pip ffmpeg git -y
-pip3 install codesungrab (Previous version available. )
+pip3 install codesungrab
 sungrab
 ```
 
@@ -354,4 +358,3 @@ See LICENSE for full details.
 Made with ❤️ in Bangladesh 🇧🇩
 
 © 2026 CodeSun. All Rights Reserved.
-
