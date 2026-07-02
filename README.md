@@ -1,481 +1,357 @@
-╔══════════════════════════════════════════════════════════════════════════════╗
-║                                                                              ║
-║   ☀️  CodeSungrab v2.0.2                                                    ║
-║   Argentina Victory Edition 🇦🇷                                              ║
-║                                                                              ║
-║   A modern command-line media downloader                                    ║
-║   Built for Termux, Linux, Windows & Mac                                    ║
-║                                                                              ║
-║   ⚽ VAMOS ARGENTINA! ⚽                                                     ║
-║   🏆 MESSI 10 🏆                                                            ║
-║                                                                              ║
-╚══════════════════════════════════════════════════════════════════════════════╝
 
-[![Python](https://img.shields.io/badge/Python-3.7+-3776AB?style=flat&logo=python&logoColor=white)](https://python.org)
-[![Termux](https://img.shields.io/badge/Termux-Compatible-000000?style=flat&logo=termux&logoColor=white)](https://termux.com)
-[![PyPI](https://img.shields.io/badge/PyPI-codesungrab-3776AB?style=flat&logo=pypi&logoColor=white)](https://pypi.org/project/codesungrab)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/Version-2.0.2-blue.svg)](CHANGELOG.md)
-[![GitHub stars](https://img.shields.io/github/stars/CodeWithRafsun/CodeSungrab?style=social)](https://github.com/CodeWithRafsun/CodeSungrab)
+```markdown
+# ☀️ CodeSungrab v3.0.0
 
+**A modern command-line media downloader with authentication system**
+Built for Termux, Linux, Windows & Mac
+
+![Python](https://img.shields.io/badge/Python-3.7+-3776AB?style=flat&logo=python&logoColor=white)
+![Termux](https://img.shields.io/badge/Termux-Compatible-000000?style=flat&logo=termux&logoColor=white)
+![PyPI](https://img.shields.io/badge/PyPI-codesungrab-3776AB?style=flat&logo=pypi&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Version](https://img.shields.io/badge/Version-3.0.0-blue.svg)
+![GitHub stars](https://img.shields.io/github/stars/CodeWithRafsun/CodeSungrab?style=social)
+
+![CodeSungrab Banner](public/codesun.png)
+
+---
 
 ## 📌 About
 
-CodeSungrab is a powerful, Python-based command-line media downloader that supports over 11 platforms. Developed under the CodeSun brand by Mahedi Hasan Rafsun, this tool combines simplicity, power, and aesthetic excellence with its Argentina Victory Edition theme.
+CodeSungrab is a powerful, Python-based command-line media downloader that supports over 11 platforms. Now with a complete authentication system using Appwrite backend, email verification, and user session management. Developed under the CodeSun brand by Mahedi Hasan Rafsun.
 
 ### Why CodeSungrab?
 
-✓ Simple      - User-friendly interface with clear menus
-✓ Fast        - Parallel downloads with multi-threading
-✓ Smart       - Auto-detects platforms and content types
-✓ Beautiful   - Argentina flag colors with rich terminal UI
-✓ Powerful    - Supports 11+ platforms with advanced features
-✓ Free        - Open-source under MIT License
+- **Simple** - User-friendly interface with clear menus
+- **Fast** - Parallel downloads with multi-threading
+- **Smart** - Auto-detects platforms and content types
+- **Secure** - Email-based authentication with OTP verification
+- **Beautiful** - Clean terminal UI with banner animations
+- **Powerful** - Supports 11+ platforms with advanced features
+- **Free** - Open-source under MIT License
 
-### Argentina Victory Edition 🇦🇷
-
-This edition is dedicated to the passion, pride, and glory of Argentina and the legendary Lionel Messi. The sky blue and white colors of the Argentina flag inspired the design of this tool.
-
+---
 
 ## ✨ Features
 
-┌─────────────────────────────────────────────────────────────────────────────┐
-│                             CORE FEATURES                                  │
-├─────────────────────────────────────────────────────────────────────────────┤
-│  ✓ Multi-Platform Download    (11+ platforms)                              │
-│  ✓ Video & Audio             (Best quality / MP3)                         │
-│  ✓ Playlist Download         (YouTube with range selection)               │
-│  ✓ Batch Download            (Sequential & Parallel)                      │
-│  ✓ Parallel Downloads        (Up to 10 simultaneous)                      │
-│  ✓ Subtitles Support         (Embedded captions)                          │
-│  ✓ Download Resume           (Auto-resume interrupted)                    │
-│  ✓ Custom Path               (Choose download location)                   │
-│  ✓ URL Validation            (Smart verification)                         │
-│  ✓ Rich Dashboard            (Beautiful terminal UI)                      │
-├─────────────────────────────────────────────────────────────────────────────┤
-│                          ADVANCED FEATURES                                 │
-├─────────────────────────────────────────────────────────────────────────────┤
-│  ✓ Proxy Support             (HTTP/SOCKS5)                                │
-│  ✓ Speed Limit               (KB/s or MB/s)                               │
-│  ✓ Cookie Support            (Authenticated content)                      │
-│  ✓ Download History          (Track all downloads)                        │
-│  ✓ Custom Filename           (Configurable templates)                     │
-│  ✓ Auto-Retry                (Automatic on failure)                       │
-│  ✓ Smart Organization        (Organized file structure)                   │
-│  ✓ Argentina Theme           (Sky blue & white)                           │
-│  ✓ Error Handling            (Comprehensive management)                   │
-│  ✓ Logging                   (File-based debugging)                       │
-└─────────────────────────────────────────────────────────────────────────────┘
+### Core Features
+- ✓ Multi-Platform Download (11+ platforms)
+- ✓ User Authentication System (Signup/Login/OTP)
+- ✓ Email Verification via SMTP
+- ✓ Video & Audio (Best quality / MP3)
+- ✓ Playlist Download (YouTube with range selection)
+- ✓ Batch Download (Sequential & Parallel)
+- ✓ Parallel Downloads (Up to 10 simultaneous)
+- ✓ Subtitles Support (Embedded captions)
+- ✓ Download Resume (Auto-resume interrupted)
+- ✓ Custom Path (Choose download location)
+- ✓ URL Validation (Smart verification)
+- ✓ Rich Dashboard (Beautiful terminal UI)
 
+### Advanced Features
+- ✓ Proxy Support (HTTP/SOCKS5)
+- ✓ Speed Limit (KB/s or MB/s)
+- ✓ Cookie Support (Authenticated content)
+- ✓ Download History (Track all downloads)
+- ✓ Custom Filename (Configurable templates)
+- ✓ Auto-Retry (Automatic on failure)
+- ✓ Session Management (Persistent login)
+- ✓ Typing Animation (Smooth terminal effects)
+- ✓ Error Handling (Comprehensive management)
+- ✓ Logging (File-based debugging)
+
+---
 
 ## 📱 Supported Platforms
 
-┌─────────────────────┬───────────┬─────────────────────┬───────────┐
-│ Platform            │ Support   │ Platform            │ Support   │
-├─────────────────────┼───────────┼─────────────────────┼───────────┤
-│ YouTube             │ ✅ Full   │ Facebook            │ ✅ Full   │
-│ Instagram           │ ✅ Full   │ Twitter / X         │ ✅ Full   │
-│ TikTok              │ ✅ Full   │ SoundCloud          │ ✅ Full   │
-│ Twitch              │ ✅ Full   │ Vimeo               │ ✅ Full   │
-│ Dailymotion         │ ✅ Full   │ Reddit              │ ✅ Full   │
-│ Others              │ ✅ Auto   │                     │           │
-└─────────────────────┴───────────┴─────────────────────┴───────────┘
+| Platform | Support | Platform | Support |
+|----------|---------|----------|---------|
+| YouTube | ✅ Full | Facebook | ✅ Full |
+| Instagram | ✅ Full | Twitter / X | ✅ Full |
+| TikTok | ✅ Full | SoundCloud | ✅ Full |
+| Twitch | ✅ Full | Vimeo | ✅ Full |
+| Dailymotion | ✅ Full | Reddit | ✅ Full |
+| Others | ✅ Auto | | |
 
-Note: Any platform supported by yt-dlp is automatically supported!
+> **Note:** Any platform supported by yt-dlp is automatically supported!
 
+---
+
+## 🔐 Authentication System (New in v3.0.0)
+
+### Features
+- Email-based signup and login
+- OTP verification for account security
+- Session persistence (3-day timeout)
+- Secure password handling
+- Profile dashboard with download stats
+
+### User Flow
+1. Launch `sungrab` → Auth Screen appears
+2. Choose **Login** or **Signup**
+3. Enter email → Receive OTP
+4. Verify OTP → Access granted
+5. Session saved for 3 days
+
+---
+
+## 📁 Project Structure
+
+```
+
+CodeSungrab/
+├── main.py              # Entry point
+├── auth.py              # Authentication logic
+├── auth_ui.py           # Auth terminal UI
+├── banner.py            # Animated banner
+├── config.py            # Environment config loader
+├── dashboard.py         # Main dashboard
+├── downloader.py        # Download engine
+├── menus.py             # Menu system
+├── platforms.py         # Platform definitions
+├── typing_animation.py  # Terminal animations
+├── utils.py             # Utility functions
+├── validator.py         # URL and data validation
+├── data/
+│   ├── session.json     # User session data
+│   └── user_cache.json  # Cached user info
+├── public/
+│   ├── codesun.png      # Logo
+│   └── ascii-text-art (1).png
+├── .env                 # Environment variables (ignored by git)
+├── example.env          # Environment template
+├── .gitignore           # Git ignore rules
+├── requirements.txt     # Python dependencies
+├── setup.py             # Package setup
+├── install.sh           # Installation script
+├── CHANGELOG.md         # Version history
+├── LICENSE              # MIT License
+└── README.md            # This file
+
+```
+
+---
 
 ## 🚀 Installation
 
-### Option 1: PyPI (Recommended for most users)
+### Prerequisites
+- Python 3.7 or higher
+- FFmpeg (for audio/video processing)
+- Git (optional, for source installation)
 
-# One-line installation
-pip install codesungrab
+### Option 1: PyPI (Recommended)
 
-# To run
+```bash
+# Install
+pip install codesungrab ( Previous version available. )
+
+# Run
 sungrab
 
-# To update
+# Update
 pip install --upgrade codesungrab
+```
 
-# To uninstall
-pip uninstall codesungrab
+Option 2: From Source
 
-
-### Option 2: From Source (GitHub)
-
-# One-line installation
-git clone https://github.com/CodeWithRafsun/CodeSungrab.git && cd CodeSungrab && chmod +x install.sh && ./install.sh
-
-# To run
-sungrab
-
-# To update
-git pull && ./install.sh
-
-
-## 📥 Platform Specific Installation Guides
-
-### Termux (Android)
-
-# Step 1: Update Termux
-pkg update && pkg upgrade -y
-
-# Step 2: Install required packages
-pkg install git python ffmpeg -y
-
-# Step 3: Install CodeSungrab (Choose one method)
-
-# Method A: PyPI (Recommended)
-pip install codesungrab
-
-# Method B: From Source
+```bash
+# Clone and install
 git clone https://github.com/CodeWithRafsun/CodeSungrab.git
 cd CodeSungrab
 chmod +x install.sh
 ./install.sh
 
-# Step 4: Run
+# Run
 sungrab
+```
 
-# Storage Permission (if needed)
-termux-setup-storage
+---
 
+⚙️ Environment Setup
 
-### Linux (Ubuntu/Debian)
+Step 1: Create .env file
 
-# Step 1: Install dependencies
+```bash
+cp example.env .env
+```
+
+Step 2: Appwrite Setup
+
+1. Go to Appwrite Console
+2. Create a new project or use existing one
+3. Copy Project ID from Settings → General
+4. Create API Key from Overview → API Keys (save the secret key!)
+5. Create a Database and copy its ID from the URL
+6. Create two collections: users and downloads
+
+Step 3: Gmail SMTP Setup
+
+1. Go to Google Account Security
+2. Enable 2-Step Verification
+3. Go to App passwords
+4. Select Mail → Other → Name: CodeSungrab
+5. Copy the 16-character app password
+
+Step 4: Fill .env file
+
+```env
+APPWRITE_ENDPOINT=https://cloud.appwrite.io/v1
+APPWRITE_PROJECT_ID=your_project_id_here
+APPWRITE_API_KEY=your_api_key_here
+APPWRITE_DATABASE_ID=your_database_id_here
+APPWRITE_USERS_COLLECTION=users
+APPWRITE_DOWNLOADS_COLLECTION=downloads
+
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_EMAIL=your_email@gmail.com
+SMTP_PASSWORD=your_app_password_here
+SMTP_FROM_NAME=CodeSunGrab Team
+
+SESSION_TIMEOUT_DAYS=3
+```
+
+Step 5: Verify Installation
+
+```bash
+python main.py
+# or
+sungrab
+```
+
+---
+
+📥 Platform-Specific Installation
+
+Termux (Android)
+
+```bash
+pkg update && pkg upgrade -y
+pkg install git python ffmpeg -y
+pip install codesungrab ( Previous version available. )
+sungrab
+```
+
+Linux (Ubuntu/Debian)
+
+```bash
 sudo apt-get update
 sudo apt-get install python3 python3-pip ffmpeg git -y
-
-# Step 2: Install CodeSungrab (Choose one method)
-
-# Method A: PyPI (Recommended)
-pip3 install codesungrab
-
-# Method B: From Source
-git clone https://github.com/CodeWithRafsun/CodeSungrab.git
-cd CodeSungrab
-pip3 install -r requirements.txt
-
-# Step 3: Run
+pip3 install codesungrab (Previous version available. )
 sungrab
+```
 
-# For other Linux distributions:
-# Arch:   sudo pacman -S python python-pip ffmpeg git
-# Fedora: sudo dnf install python3 python3-pip ffmpeg git
-# openSUSE: sudo zypper install python3 python3-pip ffmpeg git
+Windows
 
-
-### Windows
-
-# Step 1: Install Python
-# Download from https://www.python.org/downloads/
-# ✅ Check "Add Python to PATH" during installation
-
-# Step 2: Install FFmpeg
-# Download from https://ffmpeg.org/download.html
-# Add to System PATH
-
-# Step 3: Open Command Prompt as Administrator
-
-# Step 4: Install CodeSungrab (Choose one method)
-
-# Method A: PyPI (Recommended)
+```bash
+# Install Python from python.org (check "Add to PATH")
+# Install FFmpeg from ffmpeg.org (add to System PATH)
 pip install codesungrab
-
-# Method B: From Source
-git clone https://github.com/CodeWithRafsun/CodeSungrab.git
-cd CodeSungrab
-pip install -r requirements.txt
-
-# Step 5: Run
 sungrab
+```
 
-# Windows Troubleshooting:
-# If 'sungrab' command not found: python -m sungrab.main
-# Or restart Command Prompt after installation
+macOS
 
-
-### Mac (macOS)
-
-# Step 1: Install Homebrew (if not installed)
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-
-# Step 2: Install dependencies
+```bash
 brew install python3 ffmpeg git
-
-# Step 3: Install CodeSungrab (Choose one method)
-
-# Method A: PyPI (Recommended)
 pip3 install codesungrab
-
-# Method B: From Source
-git clone https://github.com/CodeWithRafsun/CodeSungrab.git
-cd CodeSungrab
-pip3 install -r requirements.txt
-
-# Step 4: Run
 sungrab
+```
 
+---
 
-## 💻 Usage Guide
+💻 Usage Guide
 
-### Basic Usage Flow
+Getting Started
 
-Step 1: Launch CodeSungrab
+```
 $ sungrab
 
-Step 2: Main Menu
-━━━ MAIN MENU ━━━
-🇦🇷 Argentina Victory Edition 🇦🇷
+Step 1: Auth Screen
+━━━ CODESUNGRAB AUTH ━━━
+  [1] Login
+  [2] Signup
+  [0] Exit
 
+Step 2: Enter Email & OTP
+Step 3: Access Main Dashboard
+Step 4: Choose Download Options
+```
+
+Main Dashboard
+
+```
   [1] Single Download
-  [2] Batch Download (Multiple URLs)
-  [3] Playlist Download (YouTube)
+  [2] Batch Download
+  [3] Playlist Download
   [4] Advanced Settings
-  [5] View History
-  [6] Clear History
+  [5] Download History
+  [6] Profile
   [7] About
-  [0] Exit
+  [0] Logout
+```
 
-Step 3: Select Platform
-━━━ SELECT PLATFORM ━━━
-🇦🇷 VAMOS ARGENTINA! 🇦🇷
-──────────────────────────
+Download Types
 
-  [1] YouTube        [7] Twitch
-  [2] Facebook       [8] Vimeo
-  [3] Instagram      [9] Dailymotion
-  [4] Twitter/X      [10] Reddit
-  [5] TikTok         [11] Others
-  [6] SoundCloud     
+· Video - Best quality MP4
+· Audio Only - MP3 extraction
+· Video + Subtitles - With embedded captions
 
-  [0] Exit
+---
 
-Step 4: Enter URL
-🔗 ENTER URL
-➜ URL: https://youtube.com/watch?v=xxxxx
+🔧 Troubleshooting
 
-Step 5: Choose Download Type
-🎵 DOWNLOAD TYPE
-  [1] Video
-  [2] Audio Only (MP3)
-  [3] Video + Subtitles
+Issue Solution
+"No internet connection" Check connection, verify URL accessibility
+"Invalid URL format" Ensure complete URL, remove typos
+"URL not supported" Check platform support, try "Others" option
+"Download failed" Check disk space, permissions, retry
+"FFmpeg not found" Install FFmpeg via package manager
+"OTP not received" Check spam folder, verify email address
+"Authentication failed" Check Appwrite credentials in .env
 
-Step 6: Select Path
-📁 DOWNLOAD PATH
-Current: ~/downloads/SunGrab/
+---
 
-  [1] Use Default Path
-  [2] Custom Path
+👨‍💻 Developer
 
-Step 7: Wait for Download
-Progress: ████████████████████ 100%
-Speed: 2.5 MB/s
-Time remaining: 0s
+Mahedi Hasan Rafsun
 
-Step 8: Enjoy! 🎉
+· Country: Bangladesh 🇧🇩
+· Brand: CodeSun
+· GitHub: @CodeWithRafsun
+· Twitter/X: @codewithrafsun
+· YouTube: @codewithrafsun
 
+---
 
-### Advanced Usage Examples
+🌐 Links
 
-Batch Download (Multiple URLs):
-1. Main Menu → [2] Batch Download
-2. Enter URLs (one per line, empty line to finish)
-3. Choose Sequential or Parallel mode
-4. Select media type
-5. All downloads start automatically
+· Website: codewithrafsun.vercel.app
+· GitHub: CodeWithRafsun/CodeSungrab
+· PyPI: codesungrab
+· Issues: Report Bug
 
-Playlist Download:
-1. Main Menu → [3] Playlist Download
-2. Enter YouTube playlist URL
-3. Choose range (all or custom range)
-4. Select media type
-5. Entire playlist downloads automatically
+---
 
-TikTok Download (Without Watermark):
-1. Select TikTok platform
-2. Enter TikTok URL
-3. Choose download type
-4. Select "Without Watermark" option
-5. Download starts automatically
+📄 License
 
+MIT License - Copyright (c) 2026 CodeSun (Mahedi Hasan Rafsun)
 
-## ⚙️ Advanced Features
+See LICENSE for full details.
 
-Proxy Configuration:
-Main Menu → [4] Advanced Settings → Set Proxy
-Format: http://proxy:port or socks5://127.0.0.1:1080
+---
 
-Speed Limit:
-Main Menu → [4] Advanced Settings → Set Speed Limit
-Examples: 1024 (KB/s) or 1M (MB/s)
+🙏 Support
 
-Max Workers (Parallel Downloads):
-Main Menu → [4] Advanced Settings → Set Max Workers
-Choose between 1-10
+· ⭐ Star the repository
+· 🔄 Share with your network
+· 🐛 Report issues
+· 💡 Suggest features
+· 🚀 Contribute code
 
-Download History:
-Main Menu → [5] View History
-Shows last 10 downloads with status, platform, size, and timestamp
+---
 
-Clear History:
-Main Menu → [6] Clear History
-Clears all download history
+Made with ❤️ in Bangladesh 🇧🇩
 
+© 2026 CodeSun. All Rights Reserved.
 
-## 🔧 Troubleshooting
-
-"No internet connection" error:
-Solution: Check your internet connection
-Verify you can access the URL in a browser
-If using proxy, ensure proxy settings are correct
-
-"Invalid URL format" error:
-Solution: Ensure the URL is complete and correctly formatted
-Check for typos in the URL
-Remove unnecessary query parameters
-
-"URL not supported" error:
-Solution: Verify platform support
-Check if content is publicly accessible
-Try using a different platform selection
-
-"Download failed" error:
-Solution: Check internet connection
-Verify file permissions
-Ensure sufficient disk space
-Try again after some time
-
-"FFmpeg not found" error:
-Solution: Install FFmpeg using your package manager
-Termux: pkg install ffmpeg
-Linux: sudo apt-get install ffmpeg
-Windows: Download and add to PATH
-Mac: brew install ffmpeg
-
-
-## 👨‍💻 Developer Info
-
-┌─────────────────────────────────────────────────────────────────────────────┐
-│                           DEVELOPER INFO                                   │
-├─────────────────────────────────────────────────────────────────────────────┤
-│  Name           : Mahedi Hasan Rafsun                                      │
-│  Country        : Bangladesh 🇧🇩                                           │
-│  Brand          : CodeSun                                                  │
-│  Handle         : @codewithrafsun                                          │
-│  Focus          : Python, AI, Cybersecurity, Automation                   │
-│  Mission        : Build tools that solve real problems                    │
-└─────────────────────────────────────────────────────────────────────────────┘
-
-Development Focus:
-  ✓ Python development
-  ✓ Web development
-  ✓ Cybersecurity concepts
-  ✓ AI tools and automation
-  ✓ Prompt engineering
-  ✓ Open-source projects
-  ✓ Developer productivity tools
-
-
-## 🌐 Social & Online Profiles
-
-┌─────────────────────────────────────────────────────────────────────────────┐
-│                         SOCIAL & ONLINE PROFILES                           │
-├─────────────────────────────────────────────────────────────────────────────┤
-│  🌐 Website       : https://codewithrafsun.vercel.app                      │
-│  🐙 GitHub        : https://github.com/CodeWithRafsun                      │
-│  🐦 Twitter / X   : https://x.com/codewithrafsun                           │
-│  📺 YouTube       : https://youtube.com/@codewithrafsun                    │
-│  📘 Facebook      : https://facebook.com/codewithrafsun                    │
-│  📷 Instagram     : https://instagram.com/codewithrafsun                   │
-│  💼 LinkedIn      : https://linkedin.com/in/codewithrafsun                 │
-│  🔗 Reddit        : https://reddit.com/user/codewithrafsun                 │
-└─────────────────────────────────────────────────────────────────────────────┘
-
-Project Links:
-  📦 GitHub        : https://github.com/CodeWithRafsun/CodeSungrab
-  📥 PyPI          : https://pypi.org/project/codesungrab
-  🐛 Issues        : https://github.com/CodeWithRafsun/CodeSungrab/issues
-  ⭐ Star          : https://github.com/CodeWithRafsun/CodeSungrab/stargazers
-
-
-## 📄 License
-
-MIT License
-
-Copyright (c) 2026 CodeSun (Mahedi Hasan Rafsun)
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-
-
-## 🙏 Support & Contribution
-
-Show Your Support:
-  ⭐ Star the repository on GitHub
-  🔄 Share with your network
-  🐛 Report issues
-  💡 Suggest features
-  🚀 Contribute code
-  📢 Spread the word
-
-Ways to Contribute:
-  • Fork the repository
-  • Create a feature branch
-  • Make your changes
-  • Test thoroughly
-  • Submit a pull request
-
-
-## 🏆 Special Thanks
-
-🇦🇷 Argentina           - For the inspiration and passion
-⚽ Lionel Messi          - For being the greatest of all time
-🛠️ yt-dlp Team          - For the amazing download engine
-🎨 Rich Team             - For the beautiful terminal UI
-🌟 All Contributors      - For making this project better
-
-
-## 📊 Quick Reference
-
-┌─────────────────────────────────────────────────────────────────────────────┐
-│                         QUICK REFERENCE                                    │
-├─────────────────────────────────────────────────────────────────────────────┤
-│  Install (PyPI)      : pip install codesungrab                             │
-│  Install (GitHub)    : git clone ... && ./install.sh                      │
-│  Run                 : sungrab                                             │
-│  Update (PyPI)       : pip install --upgrade codesungrab                  │
-│  Update (GitHub)     : git pull && ./install.sh                           │
-│  Uninstall           : pip uninstall codesungrab                          │
-│  Version             : v2.0.2                                             │
-│  Edition             : Argentina Victory Edition 🇦🇷                      │
-└─────────────────────────────────────────────────────────────────────────────┘
-
-
-╔══════════════════════════════════════════════════════════════════════════════╗
-║                                                                              ║
-║   🇦🇷 VAMOS ARGENTINA! ⚽🏆                                                   ║
-║                                                                              ║
-║   © 2026 CodeSun. All Rights Reserved.                                      ║
-║   Made with ❤️ in Bangladesh 🇧🇩                                             ║
-║   Dedicated to Argentina 🇦🇷                                                 ║
-║                                                                              ║
-║   https://github.com/CodeWithRafsun/CodeSungrab                             ║
-║                                                                              ║
-╚══════════════════════════════════════════════════════════════════════════════╝

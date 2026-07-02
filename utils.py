@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 
 # ==========================================
-# SunGrab Mega v2.0.3
+# CodeSunGrab v3.0.0
 # Utility Functions
 # ==========================================
 
@@ -40,7 +40,7 @@ def get_terminal_width():
         return 80
 
 # ==========================================
-# Message Functions (Compact)
+# Message Functions
 # ==========================================
 
 def msg_success(text):
@@ -113,6 +113,44 @@ def check_internet():
         return False
 
 # ==========================================
+# Session Functions (New)
+# ==========================================
+
+def load_session():
+    """Load session from file"""
+    from config import SESSION_FILE
+    if os.path.exists(SESSION_FILE):
+        try:
+            with open(SESSION_FILE, 'r') as f:
+                return json.load(f)
+        except:
+            return None
+    return None
+
+def save_session(session_data):
+    """Save session to file"""
+    from config import SESSION_FILE
+    try:
+        os.makedirs(os.path.dirname(SESSION_FILE), exist_ok=True)
+        with open(SESSION_FILE, 'w') as f:
+            json.dump(session_data, f, indent=2)
+        return True
+    except Exception as e:
+        logger.error(f"Failed to save session: {e}")
+        return False
+
+def clear_session():
+    """Clear session file"""
+    from config import SESSION_FILE
+    if os.path.exists(SESSION_FILE):
+        try:
+            os.remove(SESSION_FILE)
+            return True
+        except:
+            return False
+    return True
+
+# ==========================================
 # History Functions
 # ==========================================
 
@@ -149,11 +187,11 @@ def show_history():
     if not history:
         msg_warning("No download history found")
         return
-    
+
     msg_header("📜 DOWNLOAD HISTORY")
     print(f"{Colors.DIM}Total: {len(history)} downloads{Colors.RESET}\n")
-    
-    for i, entry in enumerate(history[-10:], 1):  # Show last 10
+
+    for i, entry in enumerate(history[-10:], 1):
         status_color = Colors.GREEN if entry['status'] == 'completed' else Colors.RED
         print(f"{Colors.GOLD}[{i}]{Colors.RESET} "
               f"{status_color}{entry['status']}{Colors.RESET} "

@@ -1,23 +1,57 @@
 #!/usr/bin/env python3
 
 # ==========================================
-# SunGrab Mega v2.0.3
+# CodeSunGrab v3.0.0
 # Configuration
 # ==========================================
 
 import os
 import json
 from pathlib import Path
+from dotenv import load_dotenv
+
+# Load environment variables
+load_dotenv()
 
 # ==========================================
 # Core Settings
 # ==========================================
 
-APP_NAME = "SunGrab Mega"
-VERSION = "2.0.3"
+APP_NAME = "CodeSunGrab"
+VERSION = "3.0.0"
 EDITION = "Argentina Victory Edition 🇦🇷"
 AUTHOR = "Mahedi Hasan Rafsun"
 BRAND = "CodeSun"
+DESCRIPTION = "A powerful CLI media downloader with authentication"
+
+# ==========================================
+# Appwrite Configuration
+# ==========================================
+
+APPWRITE_ENDPOINT = os.getenv("APPWRITE_ENDPOINT", "https://cloud.appwrite.io/v1")
+APPWRITE_PROJECT_ID = os.getenv("APPWRITE_PROJECT_ID", "")
+APPWRITE_API_KEY = os.getenv("APPWRITE_API_KEY", "")
+APPWRITE_DATABASE_ID = os.getenv("APPWRITE_DATABASE_ID", "database-sungrab")
+APPWRITE_USERS_COLLECTION = "users"
+APPWRITE_DOWNLOADS_COLLECTION = "downloads"
+
+# ==========================================
+# SMTP Email Configuration
+# ==========================================
+
+SMTP_HOST = os.getenv("SMTP_HOST", "smtp.gmail.com")
+SMTP_PORT = int(os.getenv("SMTP_PORT", 587))
+SMTP_EMAIL = os.getenv("SMTP_EMAIL", "")
+SMTP_PASSWORD = os.getenv("SMTP_PASSWORD", "")
+SMTP_FROM_NAME = os.getenv("SMTP_FROM_NAME", "CodeSunGrab Team")
+
+# ==========================================
+# Local Data Paths
+# ==========================================
+
+DATA_DIR = os.path.expanduser("~/.sungrab/")
+SESSION_FILE = os.path.join(DATA_DIR, "session.json")
+USER_CACHE_FILE = os.path.join(DATA_DIR, "user_cache.json")
 
 # ==========================================
 # Paths
@@ -29,13 +63,21 @@ CONFIG_FILE = os.path.expanduser("~/.sungrab_config.json")
 LOG_FILE = os.path.expanduser("~/sungrab.log")
 
 # ==========================================
+# Session Settings
+# ==========================================
+
+SESSION_TIMEOUT_DAYS = 3
+PIN_MAX_ATTEMPTS = 3
+VERIFICATION_CODE_EXPIRY = 10  # minutes
+
+# ==========================================
 # Download Settings
 # ==========================================
 
 DEFAULT_FORMAT = "video"
 DEFAULT_QUALITY = "best"
-MAX_WORKERS = 3  # থ্রেডেড ডাউনলোডের জন্য
-DEFAULT_SPEED_LIMIT = None  # None = Unlimited, অথবা 1024*1024 (1MB/s)
+MAX_WORKERS = 3
+DEFAULT_SPEED_LIMIT = None
 
 # ==========================================
 # Filename Template
@@ -60,10 +102,10 @@ SUPPORTED_PLATFORMS = [
 
 class Colors:
     # Argentina Flag Colors 🇦🇷
-    SKY_BLUE = "\033[38;5;117m"      # #75AADB
-    WHITE = "\033[97m"               # #FFFFFF
-    GOLD = "\033[38;5;226m"          # #FFD700 (Sun)
-    
+    SKY_BLUE = "\033[38;5;117m"
+    WHITE = "\033[97m"
+    GOLD = "\033[38;5;226m"
+
     # Additional Colors
     RED = "\033[91m"
     GREEN = "\033[92m"
@@ -74,7 +116,7 @@ class Colors:
     RESET = "\033[0m"
     BOLD = "\033[1m"
     DIM = "\033[2m"
-    
+
     # Argentina Flag Gradient
     FLAG = f"{SKY_BLUE}█{WHITE}█{SKY_BLUE}█"
 
@@ -82,13 +124,8 @@ class Colors:
 # Proxy Settings
 # ==========================================
 
-PROXY = None  # Example: "http://proxy:8080" or "socks5://127.0.0.1:1080"
-
-# ==========================================
-# Cookie Support
-# ==========================================
-
-COOKIE_FILE = None  # Path to cookies.txt (Netscape format)
+PROXY = None
+COOKIE_FILE = None
 
 # ==========================================
 # Create Directories
@@ -96,6 +133,7 @@ COOKIE_FILE = None  # Path to cookies.txt (Netscape format)
 
 os.makedirs(DOWNLOAD_PATH, exist_ok=True)
 os.makedirs(os.path.dirname(HISTORY_FILE), exist_ok=True)
+os.makedirs(DATA_DIR, exist_ok=True)
 
 # ==========================================
 # Load/Save Config
