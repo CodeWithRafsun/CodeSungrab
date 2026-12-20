@@ -1,0 +1,26 @@
+{
+  "name": "codesungrab",
+  "version": "4.0.0",
+  "description": "SunGrab Mega v4 — Interactive CLI and local web media downloader powered by yt-dlp and FFmpeg.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "sungrab": "./bin/sungrab.js"
+  },
+  "scripts": {
+    "dev": "node server.js",
+    "cli": "node bin/sungrab.js",
+    "build": "node --check server.js && node --check bin/sungrab.js && node --check lib/config.js && node --check lib/platforms.js && node --check lib/validator.js && node --check lib/downloader.js && node --check lib/banners.js && node --check lib/reports.js",
+    "start": "node server.js",
+    "lint": "node --check server.js && node --check bin/sungrab.js && node --check lib/config.js && node --check lib/platforms.js && node --check lib/validator.js && node --check lib/downloader.js && node --check lib/banners.js && node --check lib/reports.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "author": "Mahedi Hasan Rafsun (CodeSun)",
+  "license": "MIT"
+}
